@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# uploads / local media
+/public/uploads/
+
+# IDE
+.vscode/
+.idea/
